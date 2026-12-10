@@ -1,5 +1,5 @@
 -- SESIÓN 01 · Escribe aquí tus consultas
--- 1. una fila en orders representa un orden con id y sus datos
+-- 1. una fila en orders representa un pedido con id y sus datos
 --`order_id` IDENTIFICADOR, `customer_id`-INT, `region` TEXT, `amount`REAL, `order_status` TEXT
 
 SELECT order_id, amount
